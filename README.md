@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24775698.svg)](https://doi.org/10.5281/zenodo.24775698)
 
 # Die römische Holzbeschaffung aus interdisziplinärer Sicht: Herkunft und Transport
 
